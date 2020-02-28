@@ -1,0 +1,21 @@
+# Issues in tuf and securesystemslib to support [PEP 458](https://www.python.org/dev/peps/pep-0458/)
+
+This is a WIP list of issues that may affect the quality of the PEP 458 implementation
+
+## specification
+
+* [#90 Clarify timestamp.json METAFILES format](https://github.com/theupdateframework/specification/pull/90)
+
+## tuf
+
+* [#983 over-eager error logging](https://github.com/theupdateframework/tuf/issues/983)
+* [#967 Improve exception hierarchy](https://github.com/theupdateframework/tuf/issues/967)
+* [#548 Misleading: "unsafely update root"](https://github.com/theupdateframework/tuf/issues/548)
+* Client and server functionality isn't separated, necessitating that all clients (i.e. `pip`) install a copy of the repository management code
+* [#958 `Repository.writeall()` does not "write all" and may leave repo in inconsistent state](https://github.com/theupdateframework/tuf/issues/958)
+* [#964 `Repository.writeall()` may not need to write all dirty roles](https://github.com/theupdateframework/tuf/issues/964)
+* [#957 Targets' `add_target(s)` methods do not correctly check passed paths](https://github.com/theupdateframework/tuf/issues/957)
+
+## securesystemslib
+
+* TBD
