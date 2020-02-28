@@ -2,7 +2,7 @@
 
 ## version 1.0.0
 
-* [#933 Remove root from snapshot](https://github.com/theupdateframework/tuf/issues/933)
+* [#933 Remove root from snapshot](https://github.com/theupdateframework/tuf/issues/933) -- WIP in [PR #988](https://github.com/theupdateframework/tuf/pull/988)
 * [#932 Reinstate full protection against slow retrieval attacks](https://github.com/theupdateframework/tuf/issues/932)
 * Implement [TAP 8](https://github.com/theupdateframework/taps/blob/master/tap8.md)
 * Implement [TAP 5](https://github.com/theupdateframework/taps/blob/master/tap5.md)
