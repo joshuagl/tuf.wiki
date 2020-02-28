@@ -16,6 +16,6 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 * [#964 `Repository.writeall()` may not need to write all dirty roles](https://github.com/theupdateframework/tuf/issues/964)
 * [#957 Targets' `add_target(s)` methods do not correctly check passed paths](https://github.com/theupdateframework/tuf/issues/957)
 
-## securesystemslib
+## securesystemslib
 
 * TBD
