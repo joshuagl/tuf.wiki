@@ -14,4 +14,4 @@
 
 ## In the reference implementation but not the spec
 
-* [TAP 4](https://github.com/theupdateframework/taps/blob/master/tap4.md) should be mentioned in the specification, see [specification#88](https://github.com/theupdateframework/specification/issues/88)
+* [TAP 4](https://github.com/theupdateframework/taps/blob/master/tap4.md) should be referenced in the specification, see [specification#88](https://github.com/theupdateframework/specification/issues/88)
