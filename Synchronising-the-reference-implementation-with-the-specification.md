@@ -1,4 +1,4 @@
-# Disparities between tuf and the TUF [specification](https://github.com/theupdateframework/specification/blob/master/tuf-spec.md)
+# Disparities between tuf and the TUF [specification](https://github.com/theupdateframework/specification/blob/master/tuf-spec.md)
 
 ## version 1.0.0
 
