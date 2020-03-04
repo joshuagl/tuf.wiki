@@ -18,4 +18,5 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 
 ## securesystemslib
 
-* TBD
+* [#172 `filepath` arg to `generate_and_write_*_keypair` may already exist](https://github.com/secure-systems-lab/securesystemslib/issues/172)
+* [#191 Revise exception taxonomy](https://github.com/secure-systems-lab/securesystemslib/issues/191)
