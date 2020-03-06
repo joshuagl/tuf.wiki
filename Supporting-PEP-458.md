@@ -4,7 +4,7 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 
 ## specification
 
-* [#90 Clarify timestamp.json METAFILES format](https://github.com/theupdateframework/specification/pull/90)
+* ~[#90 Clarify timestamp.json METAFILES format](https://github.com/theupdateframework/specification/pull/90)~
 
 ## tuf
 
@@ -15,6 +15,7 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 * [#958 `Repository.writeall()` does not "write all" and may leave repo in inconsistent state](https://github.com/theupdateframework/tuf/issues/958)
 * [#964 `Repository.writeall()` may not need to write all dirty roles](https://github.com/theupdateframework/tuf/issues/964)
 * [#957 Targets' `add_target(s)` methods do not correctly check passed paths](https://github.com/theupdateframework/tuf/issues/957)
+* Probably need an `add_target_fileinfo()`
 
 ## securesystemslib
 
