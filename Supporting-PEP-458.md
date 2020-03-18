@@ -11,7 +11,7 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 ### P0 (blocking PEP 458 implementation progress)
 
 * [#957 Targets' `add_target(s)` methods do not correctly check passed paths](https://github.com/theupdateframework/tuf/issues/957)
-* [#994 Refactor `add_target_to_bin` and `remove_target_from_bin`](https://github.com/theupdateframework/tuf/issues/994) __Note__: requires coordination with [#957] (https://github.com/theupdateframework/tuf/issues/957)
+* [#994 Refactor `add_target_to_bin` and `remove_target_from_bin`](https://github.com/theupdateframework/tuf/issues/994) __Note__: requires coordination with [#957](https://github.com/theupdateframework/tuf/issues/957)
 * [#1003 Take fileinfo kwarg in add_target and add_target_to_bin methods](https://github.com/theupdateframework/tuf/issues/1003)
 * [#1004 Take use_existing_fileinfo kwarg in write and writeall methods](https://github.com/theupdateframework/tuf/issues/1004) __Note__: depends on [#1003](https://github.com/theupdateframework/tuf/issues/1003)
 
