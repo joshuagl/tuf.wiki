@@ -4,6 +4,7 @@
 
 * ~[#933 Remove root from snapshot](https://github.com/theupdateframework/tuf/issues/933) -- Fixed in [PR #988](https://github.com/theupdateframework/tuf/pull/988)~
 * [#932 Reinstate full protection against slow retrieval attacks](https://github.com/theupdateframework/tuf/issues/932) -- proposed GSoC project
+* [#996 Make length and hashes optional in snapshot/timestamp metadata](https://github.com/theupdateframework/tuf/issues/996)
 * Implement [TAP 8](https://github.com/theupdateframework/taps/blob/master/tap8.md)
 * Implement [TAP 5](https://github.com/theupdateframework/taps/blob/master/tap5.md)
 
