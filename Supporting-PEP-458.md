@@ -18,7 +18,7 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 
 ### P1
 
-* [#995 `delegate_hashed_bins` must hash a target path as it appears in metadata](https://github.com/theupdateframework/tuf/issues/994)
+* [#995 `delegate_hashed_bins` must hash a target path as it appears in metadata](https://github.com/theupdateframework/tuf/issues/994) __WIP - PR Submitted__
 * [#958 `Repository.writeall()` does not "write all" and may leave repo in inconsistent state](https://github.com/theupdateframework/tuf/issues/958)
 * [#964 `Repository.writeall()` may not need to write all dirty roles](https://github.com/theupdateframework/tuf/issues/964)
 
