@@ -15,6 +15,7 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 * [#1003 Take fileinfo kwarg in add_target and add_target_to_bin methods](https://github.com/theupdateframework/tuf/issues/1003) __WIP – PR Submitted__ __Note__: best handled after [#994](https://github.com/theupdateframework/tuf/issues/994)
 * [#1004 Take use_existing_fileinfo kwarg in write and writeall methods](https://github.com/theupdateframework/tuf/issues/1004) __Note – PR Submitted__: depends on [#1003](https://github.com/theupdateframework/tuf/issues/1003)
 * [#1005 Fix performance issues in delegate_hashed_bins](https://github.com/theupdateframework/tuf/issues/1005) __Note__: There's a quick fix as well as medium-term and long-term refactoring suggested. The quick fix is __WIP__ for the purposes of supporting PEP 458
+* [#1009 Support abstract files and directories](https://github.com/theupdateframework/tuf/issues/1009)
 
 ### P1
 
@@ -30,6 +31,10 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 * Client and server functionality isn't separated, necessitating that all clients (i.e. `pip`) install a copy of the repository management code
 
 ## securesystemslib
+
+### P0 (blocking PEP 458 implementation progress)
+
+* Support abstract files and directories and update code for file operations (see [TUF #1009](https://github.com/theupdateframework/tuf/issues/1009))
 
 ### P1
 
