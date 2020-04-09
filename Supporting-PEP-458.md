@@ -10,12 +10,13 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 
 ### P0 (blocking PEP 458 implementation progress)
 
-* [#957 Targets' `add_target(s)` methods do not correctly check passed paths](https://github.com/theupdateframework/tuf/issues/957) __WIP – PR Submitted__ 
+* [#1009 Support abstract files and directories](https://github.com/theupdateframework/tuf/issues/1009)
+* [#1010 Problems running tuf unit tests against local version of securesyslib](https://github.com/theupdateframework/tuf/issues/1010)
+* ~[#957 Targets' `add_target(s)` methods do not correctly check passed paths](https://github.com/theupdateframework/tuf/issues/957) ~
 * ~[#994 Refactor `add_target_to_bin` and `remove_target_from_bin`](https://github.com/theupdateframework/tuf/issues/994)~
 * ~[#1003 Take fileinfo kwarg in add_target and add_target_to_bin methods](https://github.com/theupdateframework/tuf/issues/1003)~
 * ~[#1004 Take use_existing_fileinfo kwarg in write and writeall methods](https://github.com/theupdateframework/tuf/issues/1004)~
-* ~[#1005 Fix performance issues in delegate_hashed_bins](https://github.com/theupdateframework/tuf/issues/1005) __Note__: There's a quick fix as well as medium-term and long-term refactoring suggested. The quick fix is __WIP – PR Submitted__ for the purposes of supporting PEP 458~
-* [#1009 Support abstract files and directories](https://github.com/theupdateframework/tuf/issues/1009)
+* ~[#1005 Fix performance issues in delegate_hashed_bins](https://github.com/theupdateframework/tuf/issues/1005) __Note__: There's a quick fix as well as medium-term and long-term refactoring suggested. The quick fix is __WIP – PR Submitted__ for the purposes of supporting PEP 458~ Quick fix landed, though underlying issues remain.
 
 ### P1
 
