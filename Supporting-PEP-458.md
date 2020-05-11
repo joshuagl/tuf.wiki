@@ -35,7 +35,7 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 
 ### P0 (blocking PEP 458 implementation progress)
 
-* Support abstract files and directories and update code for file operations (see [TUF #1009](https://github.com/theupdateframework/tuf/issues/1009)) - **[WIP](https://github.com/secure-systems-lab/securesystemslib/pull/232)**
+* ~Support abstract files and directories and update code for file operations (see [TUF #1009](https://github.com/theupdateframework/tuf/issues/1009)) - **[WIP](https://github.com/secure-systems-lab/securesystemslib/pull/232)**~
 
 ### P1
 
