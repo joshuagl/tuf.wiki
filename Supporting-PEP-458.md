@@ -10,7 +10,7 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 
 ### P0 (blocking PEP 458 implementation progress)
 
-* [#1009 Support abstract files and directories](https://github.com/theupdateframework/tuf/issues/1009) - **[WIP](https://github.com/theupdateframework/tuf/pull/1024)**
+* ~[#1009 Support abstract files and directories](https://github.com/theupdateframework/tuf/issues/1009)~
 * ~[#1010 Problems running tuf unit tests against local version of securesyslib](https://github.com/theupdateframework/tuf/issues/1010)**~
 * ~[#957 Targets' `add_target(s)` methods do not correctly check passed paths](https://github.com/theupdateframework/tuf/issues/957)~
 * ~[#994 Refactor `add_target_to_bin` and `remove_target_from_bin`](https://github.com/theupdateframework/tuf/issues/994)~
