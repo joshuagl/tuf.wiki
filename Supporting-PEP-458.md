@@ -10,6 +10,10 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 
 ### P0 (blocking PEP 458 implementation progress)
 
+* [#1048 support updating individual metadata upon addition of target file](https://github.com/theupdateframework/tuf/issues/1048)
+* [#1045 load_repository() does not load correctly Targets objects of delegated roles](https://github.com/theupdateframework/tuf/issues/1045) – *[WIP](https://github.com/theupdateframework/tuf/pull/1052)*
+* [#574 Reading some attributes of a delegated targets role after loading a repository throws a KeyError](https://github.com/theupdateframework/tuf/issues/574) – *WIP*
+* ~[#1046 load_repository does not load target file info for delegated targets metadata](https://github.com/theupdateframework/tuf/issues/1046)~
 * ~[#1009 Support abstract files and directories](https://github.com/theupdateframework/tuf/issues/1009)~
 * ~[#1010 Problems running tuf unit tests against local version of securesyslib](https://github.com/theupdateframework/tuf/issues/1010)~
 * ~[#957 Targets' `add_target(s)` methods do not correctly check passed paths](https://github.com/theupdateframework/tuf/issues/957)~
@@ -21,8 +25,6 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 ### P1
 
 * ~[#995 `delegate_hashed_bins` must hash a target path as it appears in metadata](https://github.com/theupdateframework/tuf/issues/994)~
-* [#958 `Repository.writeall()` does not "write all" and may leave repo in inconsistent state](https://github.com/theupdateframework/tuf/issues/958) – *WIP*
-* [#964 `Repository.writeall()` may not need to write all dirty roles](https://github.com/theupdateframework/tuf/issues/964) - *WIP*
 
 ### P2
 
@@ -30,12 +32,14 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 * [#967 Improve exception hierarchy](https://github.com/theupdateframework/tuf/issues/967)
 * [#548 Misleading: "unsafely update root"](https://github.com/theupdateframework/tuf/issues/548)
 * Client and server functionality isn't separated, necessitating that all clients (i.e. `pip`) install a copy of the repository management code
+* [#958 `Repository.writeall()` does not "write all" and may leave repo in inconsistent state](https://github.com/theupdateframework/tuf/issues/958) – *deferred*
+* [#964 `Repository.writeall()` may not need to write all dirty roles](https://github.com/theupdateframework/tuf/issues/964) - *deferred*
 
 ## securesystemslib
 
 ### P0 (blocking PEP 458 implementation progress)
 
-* ~Support abstract files and directories and update code for file operations (see [TUF #1009](https://github.com/theupdateframework/tuf/issues/1009)) - **[WIP](https://github.com/secure-systems-lab/securesystemslib/pull/232)**~
+* ~Support abstract files and directories and update code for file operations (see [TUF #1009](https://github.com/theupdateframework/tuf/issues/1009))~
 
 ### P1
 
