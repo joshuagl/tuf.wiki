@@ -11,7 +11,7 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 ### P0 (blocking PEP 458 implementation progress)
 
 * [#1048 support updating individual metadata upon addition of target file](https://github.com/theupdateframework/tuf/issues/1048)
-* [#1045 load_repository() does not load correctly Targets objects of delegated roles](https://github.com/theupdateframework/tuf/issues/1045) – *[WIP](https://github.com/theupdateframework/tuf/pull/1052)*
+* ~[#1045 load_repository() does not load correctly Targets objects of delegated roles](https://github.com/theupdateframework/tuf/issues/1045)~
 * [#574 Reading some attributes of a delegated targets role after loading a repository throws a KeyError](https://github.com/theupdateframework/tuf/issues/574) – *WIP*
 * ~[#1046 load_repository does not load target file info for delegated targets metadata](https://github.com/theupdateframework/tuf/issues/1046)~
 * ~[#1009 Support abstract files and directories](https://github.com/theupdateframework/tuf/issues/1009)~
@@ -24,6 +24,8 @@ This is a WIP list of issues that may affect the quality of the PEP 458 implemen
 
 ### P1
 
+* [#1079 Updater: mirrors configuration tweaks](https://github.com/theupdateframework/tuf/issues/1079)
+* [#1080 Updater: Way to disable hash prefix for consistent_snapshot](https://github.com/theupdateframework/tuf/issues/1080)
 * ~[#995 `delegate_hashed_bins` must hash a target path as it appears in metadata](https://github.com/theupdateframework/tuf/issues/994)~
 
 ### P2
